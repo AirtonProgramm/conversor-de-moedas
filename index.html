@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Moedas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Conversor de Moedas</h1>
+
+        <p>Indique o valor que deseja converter:</p>
+        <input type="number" name="valor" id="valor">
+
+        <p>Moeda de Origem</p>
+        <select id="moedaOrigem">
+            <option value="BRL">BRL</option>
+            <option value="EUR">EUR</option>
+            <option value="USD">USD</option>
+        </select>
+
+        <p>Moeda que deseja converter:</p>
+        <select id="moedaConvertida">
+            <option value="BRL">BRL</option>
+            <option value="EUR">EUR</option>
+            <option value="USD">USD</option>
+        </select>
+
+        <br>
+
+        <button id="converter">Converter</button>
+
+        <h2 id="resultado">Resultado</h2>
+        <input type="text" id="resultadoValor" readonly>
+    </div>
+
+    <script src="moeda.js"></script>
+</body>
+
+</html>
